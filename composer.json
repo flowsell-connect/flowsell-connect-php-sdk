@@ -1,0 +1,35 @@
+{
+  "name": "flowsell/connect",
+  "description": "Official PHP SDK for FlowSell Connect wrapper APIs.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://connect.flowsell.app",
+  "support": {
+    "docs": "https://connect.flowsell.app/sdk",
+    "source": "https://github.com/flowsell-connect/flowsell-connect-php-sdk"
+  },
+  "authors": [
+    {
+      "name": "FlowSell",
+      "email": "connect.flowsell@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "FlowSell\\Connect\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": [
+      "php -l src/FlowSell.php",
+      "php -l src/FlowSellException.php",
+      "php -l examples/send-message.php",
+      "php -l examples/send-template.php"
+    ]
+  }
+}
