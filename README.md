@@ -4,6 +4,10 @@ Official PHP SDK for FlowSell Connect wrapper APIs.
 
 FlowSell Connect exposes one developer interface for messaging channels. WhatsApp is live first; future channels will use the same message contract.
 
+- Package: https://packagist.org/packages/flowsell/connect
+- Repository: https://github.com/flowsell-connect/flowsell-connect-php-sdk
+- Documentation: https://connect.flowsell.app/sdk
+
 ## Install
 
 ```bash

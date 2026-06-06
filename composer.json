@@ -6,7 +6,8 @@
   "homepage": "https://connect.flowsell.app",
   "support": {
     "docs": "https://connect.flowsell.app/sdk",
-    "source": "https://github.com/flowsell-connect/flowsell-connect-php-sdk"
+    "source": "https://github.com/flowsell-connect/flowsell-connect-php-sdk",
+    "issues": "https://github.com/flowsell-connect/flowsell-connect-php-sdk/issues"
   },
   "authors": [
     {
